@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+# 모델 weight / 체크포인트
+checkpoints/
+*.pth
+
+# 데이터셋 전체 제외
+data/
+*.tar.gz
+
+# (원하면) 실험 결과 로그는 남기고 싶으면 results/는 빼도 되고, 
+# results/ 도 굳이 안 올리려면 아래 줄 추가:
+# results/
+
